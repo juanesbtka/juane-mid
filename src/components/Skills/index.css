@@ -1,0 +1,5 @@
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill-card{padding:18px}
+.skill-card .tags{display:flex;flex-wrap:wrap;gap:8px;padding-top:8px}
+.skill-card .tags span{background:var(--pink-100);padding:8px 12px;border-radius:999px;color:#6b3f45}
+@media (max-width:900px){.skills-grid{grid-template-columns:1fr}}

@@ -1,0 +1,23 @@
+:root {
+  --font-sans: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:var(--font-sans);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  background: var(--bg);
+  color: #3b2a2d;
+  min-height:100vh;
+}
+
+a{color:inherit}
+img{max-width:100%;display:block}
+
+code{background:#fff0f3;padding:2px 6px;border-radius:6px}
+
+/* Enable smooth scrolling for anchor navigation */
+html{scroll-behavior:smooth}

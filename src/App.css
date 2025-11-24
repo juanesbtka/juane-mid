@@ -1,0 +1,40 @@
+:root{
+  --bg:#fff5f7;
+  --header-height:72px;
+  --pink-100:#ffdfe8;
+  --pink-200:#ffc6d6;
+  --accent:#ff7aa6; /* existing accent color */
+  --accent-soft:#ff9fbf; /* softer pink for fonts/accents */
+  --muted:#7a515a;
+  --card-bg: #ffffff;
+  --shadow: 0 10px 30px rgba(255,120,150,0.07);
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.cv-root{
+  width:100%;
+  min-height:100vh;
+  background: radial-gradient(800px 400px at 10% 30%, rgba(255,182,203,0.18), transparent),
+              radial-gradient(600px 300px at 80% 70%, rgba(255,182,203,0.12), transparent),
+              var(--bg);
+  color: #3b2a2d;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #ffd0e0aa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.card { padding: 2em; }
+
+.read-the-docs { color: #888; }
